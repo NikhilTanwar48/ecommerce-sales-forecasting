@@ -1,0 +1,11 @@
+# Raw dataset (download from Kaggle; excluded from git due to file size)
+online_retail_II.csv
+*.zip
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
